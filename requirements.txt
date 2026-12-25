@@ -1,0 +1,6 @@
+Telethon==1.46.0
+cryptg
+hachoir
+yt-dlp[default]>=2026.3.17
+deno>=2.3
+imageio-ffmpeg>=0.6
